@@ -3,7 +3,7 @@ name: CI/CD for Static Website
 on:
   push:
     branches: [ main ]
-
+  workflow_dispatch:   # разрешает запуск вручную кнопкой
 jobs:
   deploy:
     runs-on: ubuntu-latest
