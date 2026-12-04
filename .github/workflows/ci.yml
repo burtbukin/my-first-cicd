@@ -7,6 +7,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # разрешаем пушить в ветку gh-pages
     
     steps:
     - name: Checkout code
